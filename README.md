@@ -288,6 +288,7 @@
 - **[Seamless.ai](https://seamless.ai/)** — Lead generation and sales intelligence
 - **[Apollo.io](https://www.apollo.io/)** — Sales intelligence platform
 - **[Hunter.io](https://hunter.io/)** — Email finder and verifier
+- **[FairValid](https://fairvalid.com)** — Email verification and FairMatch contact search, with web, API and MCP access; account required.
 
 ### 🎥 Content & Media Creation
 *Build your brand presence*
