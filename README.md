@@ -268,6 +268,7 @@
 *Build your community*
 
 - **[Buffer](https://buffer.com/)** — Social media management
+- **[Sofia](https://www.sofia-post.com/en)** — Draft and schedule social posts from photos on WhatsApp
 - **[Hootsuite](https://www.hootsuite.com/)** — Social media dashboard
 - **[Discord](https://discord.com/)** — Community platform
 - **[Circle](https://circle.so/)** — Community platform for creators
